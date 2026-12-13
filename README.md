@@ -2,17 +2,32 @@
 
 Paper by Hariharan Narayanan, with the accompanying Lean 4 formalization.
 
-**[Read the paper (PDF)](general-fan-identity.pdf)** · **[Browse the Lean formalization](lean/)** · **[Download the Lean certificate](general-fan-lean-certificate.zip)**
+**[Read the paper (PDF)](general-fan-identity.pdf)** · **[Download manuscript sources](general-fan-identity-source.zip)** · **[Download the full bundle](general-fan-identity-readable.zip)** · **[Browse the Lean formalization](lean/)**
 
-The paper proves an explicit matching formula for the multidimensional octahedron recurrence on a simplex, with initial data on a two-dimensional fan of triangular panels. The supplied PDF is published unchanged, including its AI disclosure.
+The paper proves an explicit matching formula for the multidimensional octahedron recurrence on a simplex, with initial data on a two-dimensional fan of triangular panels. This repository contains the current manuscript, its LaTeX sources, and the accompanying Lean certificate.
 
 ## Files
 
 - `general-fan-identity.pdf`: the 32-page paper.
+- `general-fan-identity.tex` and `assets/`: the manuscript source and its four required figure assets.
+- `general-fan-identity-source.zip`: submission package containing only the LaTeX manuscript and required figures, with no Lean files.
+- `general-fan-identity-readable.zip`: complete download bundle containing the current manuscript source and PDF, Lean formalization, and numerical experiments.
+- `general-fan-identity-README.txt`: manuscript background and reproduction notes.
 - `lean/`: complete formalization sources, toolchain and dependency pins, verification scripts, certificate manifest, and recorded verification logs.
 - `general-fan-lean-certificate.zip`: the same Lean package as a standalone download.
 - `general-fan-lean-certificate.sha256`: checksum of the certificate archive.
 - `SHA256SUMS`: SHA-256 checksums of the files in this repository.
+
+## Compile the manuscript
+
+From the repository root, or after extracting the manuscript source ZIP, run:
+
+```sh
+pdflatex -interaction=nonstopmode -halt-on-error general-fan-identity.tex
+pdflatex -interaction=nonstopmode -halt-on-error general-fan-identity.tex
+```
+
+Standard TeX Live packages suffice. The bibliography is included in the main source. The manuscript links to the public Lean certificate, so no Lean files are required to compile it.
 
 ## Verify the formalization
 
