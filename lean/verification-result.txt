@@ -1,0 +1,2 @@
+PASS: 2094 theorem audits; all source hashes match; only standard Lean axioms.
+Scope: complete arbitrary-fan identity, full recurrence extension, and translated targets.

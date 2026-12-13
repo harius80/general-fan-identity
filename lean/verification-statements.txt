@@ -1,0 +1,74 @@
+def FanIdentity.Full.FanFormula : ℕ → ℕ → (ℕ → ℕ) → (FanIdentity.Full.IntegerPoint → ℝ) → ℝ → Prop :=
+fun m n a seed value =>
+  ∃ M,
+    (∀ (N : FanIdentity.Full.RetainedMatchings (FanIdentity.Full.natTarget m a)),
+        FanIdentity.Full.matchingScore
+            (FanIdentity.Full.symmetricEdgeScore
+              (FanIdentity.Full.natPanels m fun t i j => seed (FanIdentity.Full.fanPanelPoint n t i j)))
+            N ≤
+          FanIdentity.Full.matchingScore
+            (FanIdentity.Full.symmetricEdgeScore
+              (FanIdentity.Full.natPanels m fun t i j => seed (FanIdentity.Full.fanPanelPoint n t i j)))
+            M) ∧
+      value =
+        (FanIdentity.Full.capScore m n a fun t i j => seed (FanIdentity.Full.fanPanelPoint n t i j)) +
+          FanIdentity.Full.matchingScore
+            (FanIdentity.Full.symmetricEdgeScore
+              (FanIdentity.Full.natPanels m fun t i j => seed (FanIdentity.Full.fanPanelPoint n t i j)))
+            M
+def FanIdentity.Full.SatisfiesTropicalOctahedra : ℕ → ℤ → (FanIdentity.Full.IntegerPoint → ℝ) → Prop :=
+fun d n h =>
+  ∀ (q : FanIdentity.Full.IntegerPoint),
+    FanIdentity.Full.OnSimplex d (n - 2) q →
+      ∀ (i j r s : Fin d),
+        i < j →
+          j < r →
+            r < s →
+              h (FanIdentity.Full.addPair q ↑i ↑r) + h (FanIdentity.Full.addPair q ↑j ↑s) =
+                max (h (FanIdentity.Full.addPair q ↑i ↑j) + h (FanIdentity.Full.addPair q ↑r ↑s))
+                  (h (FanIdentity.Full.addPair q ↑i ↑s) + h (FanIdentity.Full.addPair q ↑j ↑r))
+FanIdentity.Full.general_fan_identity_from_seed_data (m n : ℕ) (a : ℕ → ℕ) (seed : FanIdentity.Full.IntegerPoint → ℝ)
+  (hsum : ∑ i ∈ Finset.range (m + 3), a i = n) (hapos : ∀ i ≤ m + 2, 1 ≤ a i) :
+  FanIdentity.Full.FanFormula m n a seed
+    (FanIdentity.Full.tropicalExtension (m + 2) n seed (FanIdentity.Full.targetPoint (m + 2) a))
+FanIdentity.Full.fan_extension_and_matching_formula (m n : ℕ) (a : ℕ → ℕ) (seed : FanIdentity.Full.IntegerPoint → ℝ)
+  (hsum : ∑ i ∈ Finset.range (m + 3), a i = n) (hapos : ∀ i ≤ m + 2, 1 ≤ a i) :
+  ∃ H,
+    FanIdentity.Full.SatisfiesTropicalOctahedra (m + 4) (↑n) H ∧
+      (∀ (q : FanIdentity.Full.IntegerPoint),
+          FanIdentity.Full.OnSimplex (m + 4) (↑n) q → FanIdentity.Full.IsFanSeed q → H q = seed q) ∧
+        FanIdentity.Full.FanFormula m n a seed (H (FanIdentity.Full.targetPoint (m + 2) a))
+FanIdentity.Full.general_fan_identity (m n : ℕ) (a : ℕ → ℕ) (h : FanIdentity.Full.IntegerPoint → ℝ)
+  (hsum : ∑ i ∈ Finset.range (m + 3), a i = n) (hapos : ∀ i ≤ m + 2, 1 ≤ a i)
+  (hh : FanIdentity.Full.SatisfiesTropicalOctahedra (m + 4) (↑n) h) :
+  FanIdentity.Full.FanFormula m n a h (h (FanIdentity.Full.targetPoint (m + 2) a))
+FanIdentity.Full.general_fan_identity_positive_apex (m n s : ℕ) (a : ℕ → ℕ) (h : FanIdentity.Full.IntegerPoint → ℝ)
+  (hsum : ∑ i ∈ Finset.range (m + 3), a i = n) (hapos : ∀ i ≤ m + 2, 1 ≤ a i)
+  (hh : FanIdentity.Full.SatisfiesTropicalOctahedra (m + 4) (↑n + ↑s) h) :
+  FanIdentity.Full.FanFormula m n a (fun q => h (FanIdentity.Full.shiftApex (↑s) q))
+    (h (FanIdentity.Full.shiftApex (↑s) (FanIdentity.Full.targetPoint (m + 2) a)))
+FanIdentity.Full.general_fan_merged_graph_nonempty (m n : ℕ) (a : ℕ → ℕ) (hsum : ∑ i ∈ Finset.range (m + 3), a i = n)
+  (hapos : ∀ i ≤ m + 2, 1 ≤ a i) : Nonempty (FanIdentity.Full.RetainedMerge.MergedMatchings ⋯)
+FanIdentity.Full.tropicalExtension_allOctahedra {k n : ℕ} (hk : 1 ≤ k) (h : FanIdentity.Full.IntegerPoint → ℝ) :
+  FanIdentity.Full.SatisfiesTropicalOctahedra (k + 2) (↑n) (FanIdentity.Full.tropicalExtension k n h)
+FanIdentity.Full.tropicalExtension_unique_full {k n : ℕ} (hk : 1 ≤ k) (h H : FanIdentity.Full.IntegerPoint → ℝ)
+  (hH : FanIdentity.Full.SatisfiesTropicalOctahedra (k + 2) (↑n) H)
+  (hseed :
+    ∀ (q : FanIdentity.Full.IntegerPoint),
+      FanIdentity.Full.OnSimplex (k + 2) (↑n) q → FanIdentity.Full.IsFanSeed q → H q = h q)
+  {q : FanIdentity.Full.IntegerPoint} (hq : FanIdentity.Full.OnSimplex (k + 2) (↑n) q) :
+  H q = FanIdentity.Full.tropicalExtension k n h q
+FanIdentity.Full.fan_path_partition (m n : ℕ) (a : ℕ → ℕ) (h : FanIdentity.Full.IntegerPoint → ℝ)
+  (hsum : ∑ i ∈ Finset.range (m + 3), a i = n) (ha : 1 ≤ a 0) (ε : ℝ) :
+  (FanIdentity.Full.partitionFunction FanIdentity.Full.edge
+      (FanIdentity.Full.splitBlack (FanIdentity.Full.natTarget m a))
+      (FanIdentity.Full.splitWhite (FanIdentity.Full.natTarget m a)) fun b w =>
+      Real.exp
+        (FanIdentity.Full.rawEdgeScore
+            (FanIdentity.Full.natPanels m fun t i j => h (FanIdentity.Full.fanPanelPoint n t i j)) b w /
+          ε)) =
+    Real.exp
+        (FanIdentity.Full.referenceScore
+            (FanIdentity.Full.natPanels m fun t i j => h (FanIdentity.Full.fanPanelPoint n t i j)) /
+          ε) *
+      FanIdentity.Full.targetPathDeterminant (m + 2) n a (FanIdentity.Full.exponentialPanels n h ε)

@@ -1,0 +1,536 @@
+✔ [1978/2067] Built FanIdentity.Plucker (3.9s)
+✔ [1981/2067] Built FanIdentity.Full.MultiExitOrder (3.8s)
+✔ [1982/2067] Built FanIdentity.Gauge (4.4s)
+✔ [1983/2067] Built FanIdentity.Full.RowStacks (4.1s)
+✔ [1998/2067] Built FanIdentity.Full.RecurrenceUniqueness (4.6s)
+⚠ [1999/2067] Built FanIdentity.Full.TriangularPaths (5.2s)
+warning: FanIdentity/Full/TriangularPaths.lean:241:45: This simp argument is unused:
+  Nat.add_left_comm
+
+Hint: Omit it from the simp argument list.
+  simp [Nat.add_assoc, Nat.add_comm,̵ ̵N̵a̵t̵.̵a̵d̵d̵_̵l̵e̵f̵t̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/TriangularPaths.lean:240:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2000/2067] Built FanIdentity.Full.Graph (5.3s)
+⚠ [2001/2067] Built FanIdentity.Full.PathDeterminants (6.8s)
+warning: FanIdentity/Full/PathDeterminants.lean:37:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.det_rectangular_mul_all`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:55:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.noninjective_intermediate_det_zero`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:73:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.collision_transposition_cancellation`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:128:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.prod_kronecker`:
+  [DecidableEq ι]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:195:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.histories_head`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:213:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.histories_length`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:254:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.histories_vertex_disjoint`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:301:25: This simp argument is unused:
+  historyWeight
+
+Hint: Omit it from the simp argument list.
+  simp [histories, h̵i̵s̵t̵o̵r̵y̵W̵e̵i̵g̵h̵t̵,̵ ̵disjointWeight, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/PathDeterminants.lean:428:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.traceOfStates_length`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:434:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.stateAt_traceOfStates`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:447:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.traceOfStates_mem`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:462:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.historyWeight_traceOfStates`:
+  [DecidableEq ι]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/PathDeterminants.lean:477:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.PathDeterminants.list_eq_of_stateAt_eq`:
+  [Fintype ι]
+  [DecidableEq ι]
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2002/2067] Built FanIdentity.RealSpecializations (3.0s)
+⚠ [2003/2067] Built FanIdentity.Full.ExitEnumeration (2.9s)
+warning: FanIdentity/Full/ExitEnumeration.lean:53:17: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  simp only [̵P̵r̵o̵d̵.̵f̵s̵t̵,̵ ̵P̵r̵o̵d̵.̵s̵n̵d̵]̵[̲P̲r̲o̲d̲.̲s̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/ExitEnumeration.lean:53:27: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  simp only [Prod.fst,̵ ̵P̵r̵o̵d̵.̵s̵n̵d̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2004/2067] Built FanIdentity.Tropicalization (7.2s)
+✔ [2005/2067] Built FanIdentity.Full.SeamCancellation (3.9s)
+✔ [2006/2067] Built FanIdentity.Full.ActualPanelOrder (2.5s)
+✔ [2007/2067] Built FanIdentity.Full.FlagDeterminants (4.3s)
+✔ [2008/2067] Built FanIdentity.Full.ConnectorMerge (3.1s)
+⚠ [2009/2067] Built FanIdentity.Full.SweepPaths (3.3s)
+warning: FanIdentity/Full/SweepPaths.lean:46:46: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: FanIdentity/Full/SweepPaths.lean:35:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.sweep_origin`:
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepPaths.lean:89:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: FanIdentity/Full/SweepPaths.lean:172:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.sweep_stays_until`:
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2010/2067] Built FanIdentity.Full.PositiveSweep (3.3s)
+⚠ [2011/2067] Built FanIdentity.Full.TriangularNetwork (4.1s)
+warning: FanIdentity/Full/TriangularNetwork.lean:42:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.layer_from_waiting`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularNetwork.lean:57:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.layer_from_active`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularNetwork.lean:169:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.layers_length`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularNetwork.lean:172:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.layers_get`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularNetwork.lean:174:15: This simp argument is unused:
+  List.getElem?_eq_getElem
+
+Hint: Omit it from the simp argument list.
+  simp [̵l̵a̵y̵e̵r̵s̵,̵L̵i̵s̵t̵.̵g̵e̵t̵E̵l̵e̵m̵?̵_̵e̵q̵_̵g̵e̵t̵E̵l̵e̵m̵,̵h̵t̵]̵[̲l̲a̲y̲e̲r̲s̲,̲ ̲h̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/TriangularNetwork.lean:302:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.paddedPath_layer_weight`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularNetwork.lean:317:28: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg h̵n̵e̵,̵F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵i̵f̵_̵p̵o̵s̵h̲n̲e̲,̲ ̲i̲f̲_̲p̲o̲s̲ heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/TriangularNetwork.lean:320:43: This simp argument is unused:
+  ht
+
+Hint: Omit it from the simp argument list.
+  simp [paddedPathState, ̲layer, ̲p.source,̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/TriangularNetwork.lean:570:2: 'change (∏ i, b i) * ((∏ i, c i) * A.det) = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [2012/2067] Built FanIdentity.Full.SignedFlagReduction (2.7s)
+✔ [2013/2067] Built FanIdentity.Full.IntegerFlags (2.9s)
+✔ [2014/2067] Built FanIdentity.Full.SeedIdentification (2.4s)
+⚠ [2015/2067] Built FanIdentity.Full.TriangularDP (2.0s)
+warning: FanIdentity/Full/TriangularDP.lean:14:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.transfer_append`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularDP.lean:34:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.TriangularNetwork.activeTransfer_zero`:
+  [Nontrivial R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/TriangularDP.lean:121:30: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.ext_iff, Fin.val_m̵k̵,̵ ̵F̵i̵n̵.̵v̵a̵l̵_̵castSucc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/TriangularDP.lean:130:17: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  simp only [F̵i̵n̵.̵v̵a̵l̵_̵m̵k̵,̵ ̵hdv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2016/2067] Built FanIdentity.PanelCancellation (14s)
+✔ [2017/2067] Built FanIdentity.Full.Frames (296s)
+⚠ [2018/2067] Built FanIdentity.Full.Peeling (305s)
+warning: FanIdentity/Full/Peeling.lean:117:46: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FanIdentity/Full/Peeling.lean:124:24: unused variable `huv`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FanIdentity/Full/Peeling.lean:141:44: unused variable `hij`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FanIdentity/Full/Peeling.lean:578:35: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2019/2067] Built FanIdentity.Full.RetainedMerge (7.6s)
+✔ [2020/2067] Built FanIdentity.Full.GraphWeights (8.3s)
+✔ [2021/2067] Built FanIdentity.Full.GlobalPanelDP (9.1s)
+✔ [2022/2067] Built FanIdentity.Full.NetworkFrames (9.3s)
+✔ [2023/2067] Built FanIdentity.Full.MultiExitTransfer (9.6s)
+⚠ [2024/2067] Built FanIdentity.Full.TargetExtraction (10s)
+warning: FanIdentity/Full/TargetExtraction.lean:69:58: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2025/2067] Built FanIdentity.Full.SweepInverse (9.5s)
+warning: FanIdentity/Full/SweepInverse.lean:29:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.History.waits_until`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepInverse.lean:41:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.History.stays_after`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepInverse.lean:85:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.History.nextValue_of_occupied`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepInverse.lean:94:8: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.History.nextValue_of_unoccupied`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepInverse.lean:256:7: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepPaths.History.ext_state`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2026/2067] Built FanIdentity.Full.PartitionLimit (10s)
+✔ [2027/2067] Built FanIdentity.Full.FanSeedCoordinates (307s)
+✔ [2028/2067] Built FanIdentity.Full.SweepBoundary (5.3s)
+✔ [2029/2067] Built FanIdentity.Full.RowLabelBounds (5.5s)
+✔ [2030/2067] Built FanIdentity.Full.FrameSeeds (5.6s)
+✔ [2031/2067] Built FanIdentity.Full.MultiExitDeterminant (4.8s)
+⚠ [2032/2067] Built FanIdentity.Full.SweepNetwork (5.6s)
+warning: FanIdentity/Full/SweepNetwork.lean:25:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepNetwork.layers_length`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepNetwork.lean:27:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepNetwork.layers_get`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepNetwork.lean:30:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepNetwork.chip_nonzero_iff`:
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/SweepNetwork.lean:52:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepNetwork.history_step_chip_nonzero`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2033/2067] Built FanIdentity.Full.ConcreteFlags (5.6s)
+✔ [2034/2067] Built FanIdentity.Full.SweepRestricted (4.7s)
+⚠ [2035/2067] Built FanIdentity.Full.SweepSum (5.6s)
+warning: FanIdentity/Full/SweepSum.lean:35:49: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [̵F̵i̵n̵s̵e̵t̵.̵m̵e̵m̵_̵f̵i̵l̵t̵e̵r̵,̵L̵i̵s̵t̵.̵m̵e̵m̵_̵t̵o̵F̵i̵n̵s̵e̵t̵,̵S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵]̵[̲F̲i̲n̲s̲e̲t̲.̲m̲e̲m̲_̲f̲i̲l̲t̲e̲r̲,̲ ̲L̲i̲s̲t̲.̲m̲e̲m̲_̲t̲o̲F̲i̲n̲s̲e̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2036/2067] Built FanIdentity.Full.ExponentialFlags (5.4s)
+✔ [2037/2067] Built FanIdentity.Full.ChipTransfer (6.1s)
+✔ [2038/2067] Built FanIdentity.Full.ChipBounds (3.7s)
+⚠ [2039/2067] Built FanIdentity.Full.SweepExponential (4.7s)
+warning: FanIdentity/Full/SweepExponential.lean:18:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.SweepNetwork.chip_exp_step`:
+  [DecidablePred D]
+  [DecidablePred A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred D] [DecidablePred A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2040/2067] Built FanIdentity.Full.TropicalExistence (5.1s)
+✔ [2041/2067] Built FanIdentity.Full.MultidimensionalRecurrence (2.9s)
+⚠ [2042/2067] Built FanIdentity.Full.PanelIncidence (334s)
+warning: FanIdentity/Full/PanelIncidence.lean:73:26: 'split' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:73:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:79:26: 'split' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:79:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:85:26: 'split' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:85:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:150:26: 'split' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: FanIdentity/Full/PanelIncidence.lean:150:26: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [2043/2067] Built FanIdentity.Full.PanelWeights (1.7s)
+⚠ [2044/2067] Built FanIdentity.Full.PanelBoundary (2.2s)
+warning: FanIdentity/Full/PanelBoundary.lean:165:26: This simp argument is unused:
+  Nat.sub_le
+
+Hint: Omit it from the simp argument list.
+  simp [triangularHeight,̵ ̵N̵a̵t̵.̵s̵u̵b̵_̵l̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2045/2067] Built FanIdentity.Full.RedCancellation (2.3s)
+✔ [2046/2067] Built FanIdentity.Full.BoundaryPrefixes (2.3s)
+✔ [2047/2067] Built FanIdentity.Full.GlobalNormalization (3.4s)
+✔ [2048/2067] Built FanIdentity.Full.GraphSumBridge (4.6s)
+⚠ [2049/2067] Built FanIdentity.Full.GraphNormalization (2.9s)
+warning: FanIdentity/Full/GraphNormalization.lean:20:59: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [upperRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedUpper,
+  ̲  ̲ ̲ ̲cappedUpper, redRectangle, h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:24:61: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [upperRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedUpper,
+  ̲  ̲ ̲ ̲ ̲ ̲cappedUpper, redRectangle, hl, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:27:61: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [upperRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedUpper,
+  ̲  ̲ ̲ ̲ ̲ ̲cappedUpper, redRectangle, h0, hl, show 0 < t.val by omega, show t̵.̵v̵a̵l̵+̵1̵t̲.̲v̲a̲l̲ ̲+̲ ̲1̲ < m̵+̵2̵m̲ ̲+̲ ̲2̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:38:59: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [lowerRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedLower,
+  ̲  ̲ ̲ ̲cappedLower, h0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:42:61: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [lowerRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedLower,
+  ̲  ̲ ̲ ̲ ̲ ̲cappedLower, hl, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:45:61: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp [lowerRetained, natTarget, leftAlpha, rightAlpha, F̵i̵n̵.̵v̵a̵l̵_̵c̵a̵s̵t̵S̵u̵c̵c̵,̵Fin.val_succ, retainedLower,
+  ̲  ̲ ̲ ̲ ̲ ̲cappedLower, h0, hl, show 0 < t.val by omega, show t̵.̵v̵a̵l̵+̵1̵t̲.̲v̲a̲l̲ ̲+̲ ̲1̲ < m̵+̵2̵m̲ ̲+̲ ̲2̲ by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNormalization.lean:95:4: This simp argument is unused:
+  Fin.val_zero
+
+Hint: Omit it from the simp argument list.
+  simp only [firstAlpha, lastAlpha, leftAlpha, rightAlpha, natTarget, natPanels, F̵i̵n̵.̵v̵a̵l̵_̵z̵e̵r̵o̵,̵ ̵Fin.val_last,
+  ̲  ̲ ̲ ̲Fin.val_castSucc, Fin.val_succ, hlast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2050/2067] Built FanIdentity.Full.MatchingPaths (3.1s)
+warning: FanIdentity/Full/MatchingPaths.lean:169:32: unused variable `hk`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FanIdentity/Full/MatchingPaths.lean:258:29: This simp argument is unused:
+  Equiv.apply_symm_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵u̵n̵c̵o̵n̵t̵r̵a̵c̵t̵F̵l̵o̵w̵,̵c̵o̵n̵t̵r̵a̵c̵t̵e̵d̵S̵u̵c̵c̵e̵s̵s̵o̵r̵,̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵a̵p̵p̵l̵y̵_̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵s̵y̵m̵m̵]̵[̲u̲n̲c̲o̲n̲t̲r̲a̲c̲t̲F̲l̲o̲w̲,̲ ̲c̲o̲n̲t̲r̲a̲c̲t̲e̲d̲S̲u̲c̲c̲e̲s̲s̲o̲r̲,̲ ̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲s̲y̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/MatchingPaths.lean:265:52: This simp argument is unused:
+  Equiv.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵u̵n̵c̵o̵n̵t̵r̵a̵c̵t̵F̵l̵o̵w̵,̵c̵o̵n̵t̵r̵a̵c̵t̵e̵d̵S̵u̵c̵c̵e̵s̵s̵o̵r̵,̵E̵q̵u̵i̵v̵.̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵t̵r̵a̵n̵s̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵a̵p̵p̵l̵y̵_̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵a̵p̵p̵l̵y̵_̵a̵p̵p̵l̵y̵,̵E̵q̵u̵i̵v̵.̵s̵y̵m̵m̵_̵s̵y̵m̵m̵]̵[̲u̲n̲c̲o̲n̲t̲r̲a̲c̲t̲F̲l̲o̲w̲,̲ ̲c̲o̲n̲t̲r̲a̲c̲t̲e̲d̲S̲u̲c̲c̲e̲s̲s̲o̲r̲,̲ ̲E̲q̲u̲i̲v̲.̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲t̲r̲a̲n̲s̲_̲a̲p̲p̲l̲y̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲E̲q̲u̲i̲v̲.̲a̲p̲p̲l̲y̲_̲s̲y̲m̲m̲_̲a̲p̲p̲l̲y̲,̲ ̲E̲q̲u̲i̲v̲.̲s̲y̲m̲m̲_̲s̲y̲m̲m̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2051/2067] Built FanIdentity.Full.TargetCoordinates (3.7s)
+⚠ [2052/2067] Built FanIdentity.Full.GraphNetwork (4.7s)
+warning: FanIdentity/Full/GraphNetwork.lean:133:20: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [hl,i̵f̵_̵p̵o̵s̵ r̵f̵l̵,̵if_neg (Ne.symm (down_ne_left b h)), ̲or_true, ̲ite_true, ̲add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNetwork.lean:134:20: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [hd,i̵f̵_̵p̵o̵s̵ r̵f̵l̵,̵if_neg (down_ne_left b h), ̲true_or, ̲ite_true, ̲zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: FanIdentity/Full/GraphNetwork.lean:212:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.GraphNetwork.transfer_outgoing`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2053/2067] Built FanIdentity.Full.GraphRouting (5.4s)
+✔ [2054/2067] Built FanIdentity.Full.ApexTranslation (5.2s)
+✔ [2055/2067] Built FanIdentity.Full.GraphExponential (5.4s)
+✔ [2056/2067] Built FanIdentity.Full.SinkEnumeration (4.9s)
+⚠ [2057/2067] Built FanIdentity.Full.GraphTransfer (5.8s)
+warning: FanIdentity/Full/GraphTransfer.lean:32:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.GraphNetwork.transfer_later_zero`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/GraphTransfer.lean:47:8: automatically included section variable(s) unused in theorem `FanIdentity.Full.GraphNetwork.gridTransfer_valid`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/GraphTransfer.lean:51:8: automatically included section variable(s) unused in theorem `FanIdentity.Full.GraphNetwork.natData_valid`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: FanIdentity/Full/GraphTransfer.lean:127:0: automatically included section variable(s) unused in theorem `FanIdentity.Full.GraphNetwork.frame_congr_below`:
+  [Nontrivial R]
+  [NoZeroDivisors R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nontrivial R] [NoZeroDivisors R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2058/2067] Built FanIdentity.Full.GraphHistory (5.5s)
+✔ [2059/2067] Built FanIdentity.Full.MatchingCompletion (8.7s)
+✔ [2060/2067] Built FanIdentity.Full.GraphWeightedPartition (2.9s)
+✔ [2061/2067] Built FanIdentity.Full.SeedScores (3.4s)
+✔ [2062/2067] Built FanIdentity.Full.FlagCompletion (4.4s)
+✔ [2063/2067] Built FanIdentity.Full.GraphPartition (2.0s)
+✔ [2064/2067] Built FanIdentity.Full.PathPartition (2.0s)
+✔ [2065/2067] Built FanIdentity.Full.FanTheorem (2.1s)
+✔ [2066/2067] Built FanIdentity (1.9s)
+Build completed successfully (2067 jobs).

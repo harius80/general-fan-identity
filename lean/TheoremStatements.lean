@@ -1,0 +1,12 @@
+import FanIdentity
+
+#print FanIdentity.Full.FanFormula
+#print FanIdentity.Full.SatisfiesTropicalOctahedra
+#check FanIdentity.Full.general_fan_identity_from_seed_data
+#check FanIdentity.Full.fan_extension_and_matching_formula
+#check FanIdentity.Full.general_fan_identity
+#check FanIdentity.Full.general_fan_identity_positive_apex
+#check FanIdentity.Full.general_fan_merged_graph_nonempty
+#check FanIdentity.Full.tropicalExtension_allOctahedra
+#check FanIdentity.Full.tropicalExtension_unique_full
+#check FanIdentity.Full.fan_path_partition
